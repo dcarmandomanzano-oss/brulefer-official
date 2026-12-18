@@ -17,6 +17,33 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+<div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="BRULEFER (EC)">
+  <div class="pl-panel pl-top"></div><div class="pl-panel pl-bottom"></div>
+  <div class="pl-grid" aria-hidden="true"></div>
+  <div class="pl-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="pl-meta mono" aria-hidden="true"><span>33.02° S · 71.55° W</span><span>ECUADOR · VIÑA DEL MAR, CL</span><span>PRESS 2026</span></div>
+  <div class="pl-core">
+    <svg class="pl-emblem" viewBox="0 0 200 200" aria-hidden="true">
+      <circle class="pl-orbit o1" cx="100" cy="100" r="88"/>
+      <ellipse class="pl-orbit o2" cx="100" cy="100" rx="92" ry="34" transform="rotate(-24 100 100)"/>
+      <ellipse class="pl-orbit o3" cx="100" cy="100" rx="92" ry="34" transform="rotate(38 100 100)"/>
+      <circle class="pl-sat s1" cx="188" cy="100" r="4"/>
+      <circle class="pl-sat s2" cx="100" cy="12" r="3"/>
+      <path class="pl-star" d="M100 28 L112 86 L172 100 L112 114 L100 172 L88 114 L28 100 L88 86 Z"/>
+      <path class="pl-star2" d="M100 62 L106 94 L138 100 L106 106 L100 138 L94 106 L62 100 L94 94 Z"/>
+    </svg>
+    <div class="pl-name"><span class="pl-word">BRULEFER</span><span class="pl-ec mono">(EC)</span></div>
+    <div class="pl-sub mono">TECH MINIMAL <b>·</b> DEEP TECH <b>·</b> TECHNO</div>
+    <div class="pl-freq" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i><i style="--i:24"></i><i style="--i:25"></i><i style="--i:26"></i><i style="--i:27"></i></div>
+    <div class="pl-progress">
+      <div class="pl-bar"><span id="plBar"></span></div>
+      <div class="pl-count mono"><span id="plCount">00</span>%</div>
+    </div>
+    <div class="pl-status mono" data-pl="loading">CARGANDO</div>
+  </div>
+</div>
+<noscript><style>.preloader{display:none!important}</style></noscript>
 <div class="grain" aria-hidden="true"></div>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
@@ -321,5 +348,32 @@
 <div class="toast mono" id="toast" role="status"></div>
 
 <script src="app.js"></script>
+<script>
+/* ===== v3 PRELOADER / INTRO ===== */
+(function(){
+  var pl=document.getElementById('preloader'); if(!pl) return;
+  var root=document.documentElement;
+  var TXT={es:'CARGANDO',en:'LOADING',pt:'CARREGANDO'};
+  try{ var l=localStorage.getItem('brulefer_lang'); var st=pl.querySelector('.pl-status'); if(l&&TXT[l]&&st) st.textContent=TXT[l]; }catch(e){}
+  root.classList.add('pl-lock');
+  var bar=document.getElementById('plBar'), cnt=document.getElementById('plCount');
+  var DUR=1300, t0=performance.now(), finished=false;
+  function setP(p){ p=Math.max(0,Math.min(100,p)); if(bar) bar.style.width=p+'%'; if(cnt) cnt.textContent=String(Math.round(p)).padStart(2,'0'); }
+  function tick(now){ if(finished) return; var k=Math.min(1,(now-t0)/DUR); var e=1-Math.pow(1-k,2.2); setP(e*100); if(k<1) requestAnimationFrame(tick); }
+  requestAnimationFrame(tick);
+  function exit(){
+    if(finished) return; finished=true;
+    setP(100);
+    setTimeout(function(){ pl.classList.add('exit'); },80);
+    setTimeout(hide,80+850);
+  }
+  function hide(){ pl.classList.add('gone'); pl.style.display='none'; pl.style.pointerEvents='none'; root.classList.remove('pl-lock'); }
+  var loaded=document.readyState==='complete';
+  if(!loaded) window.addEventListener('load',function(){ loaded=true; });
+  setTimeout(function(){ exit(); },1400);
+  // fallback garantizado: nunca bloquea la página
+  setTimeout(function(){ finished=true; hide(); },3600);
+})();
+</script>
 </body>
 </html>
