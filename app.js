@@ -8,7 +8,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 
 /* ---------- i18n ---------- */
 const I18N = {
-es:{sc_new:"NUEVO",sc_liveset:"LIVE SET",nav_sets:"Sets en vivo",sets_h:"Sets en vivo / Live sets",sets_sub:"Mira y escucha sus sets directo aquí, sin salir de la web.",video_set:"VIDEO SET",watch_yt:"Ver en YouTube",channel_yt:"Canal @bruleferec",open_sc:"Abrir en SoundCloud",gallery_title:"Galería editorial",nav_bio:"Bio",nav_music:"Música",nav_store:"Tienda",nav_tour:"Fechas",nav_gallery:"Galería",nav_booking:"Booking",cart:"Carrito",
+es:{chile:"CHILE",flyers_h:"Archivo de presentaciones",sc_new:"NUEVO",sc_liveset:"LIVE SET",nav_sets:"Sets en vivo",sets_h:"Sets en vivo / Live sets",sets_sub:"Mira y escucha sus sets directo aquí, sin salir de la web.",video_set:"VIDEO SET",watch_yt:"Ver en YouTube",channel_yt:"Canal @bruleferec",open_sc:"Abrir en SoundCloud",gallery_title:"Galería editorial",nav_bio:"Bio",nav_music:"Música",nav_store:"Tienda",nav_tour:"Fechas",nav_gallery:"Galería",nav_booking:"Booking",cart:"Carrito",
 hero_loc:"VIÑA DEL MAR, CHILE · ECUADOR",hero_eyebrow:"DJ · PRODUCTOR · TECH MINIMAL / DEEP TECH",badge_world:"MUNDIAL · ESSENTIAL MINIMAL",
 cta_listen:"Escuchar ahora",cta_store:"Tienda — Drop 001",scroll:"DESLIZA",
 bio_title:"Bio & Trayectoria",
@@ -33,7 +33,7 @@ req:"Completa tu nombre y correo.",sent_wa:"Abriendo WhatsApp…",sent_mail:"Abr
 wa_order_intro:"Hola BRULEFER (EC), quiero hacer este pedido de la tienda:",wa_total:"Total",wa_booking_intro:"Hola, quiero contratar a BRULEFER (EC).",wa_fan:"Hola, quiero unirme a la lista de fans de BRULEFER (EC). Mi correo:",
 bk_name:"Nombre",bk_email:"Correo",bk_date:"Fecha del evento",bk_city:"Ciudad / Club",bk_type:"Tipo de evento",bk_msg:"Mensaje",subject:"Booking BRULEFER (EC)",
 ecuador:"ECUADOR"},
-en:{sc_new:"NEW",sc_liveset:"LIVE SET",nav_sets:"Live sets",sets_h:"Live sets",sets_sub:"Watch and listen to his sets right here, without leaving the site.",video_set:"VIDEO SET",watch_yt:"Watch on YouTube",channel_yt:"Channel @bruleferec",open_sc:"Open on SoundCloud",gallery_title:"Editorial gallery",nav_bio:"Bio",nav_music:"Music",nav_store:"Store",nav_tour:"Tour",nav_gallery:"Gallery",nav_booking:"Booking",cart:"Cart",
+en:{chile:"CHILE",flyers_h:"Show archive",sc_new:"NEW",sc_liveset:"LIVE SET",nav_sets:"Live sets",sets_h:"Live sets",sets_sub:"Watch and listen to his sets right here, without leaving the site.",video_set:"VIDEO SET",watch_yt:"Watch on YouTube",channel_yt:"Channel @bruleferec",open_sc:"Open on SoundCloud",gallery_title:"Editorial gallery",nav_bio:"Bio",nav_music:"Music",nav_store:"Store",nav_tour:"Tour",nav_gallery:"Gallery",nav_booking:"Booking",cart:"Cart",
 hero_loc:"VIÑA DEL MAR, CHILE · ECUADOR",hero_eyebrow:"DJ · PRODUCER · TECH MINIMAL / DEEP TECH",badge_world:"WORLDWIDE · ESSENTIAL MINIMAL",
 cta_listen:"Listen now",cta_store:"Store — Drop 001",scroll:"SCROLL",
 bio_title:"Bio & Journey",
@@ -58,7 +58,7 @@ req:"Please fill in your name and email.",sent_wa:"Opening WhatsApp…",sent_mai
 wa_order_intro:"Hi BRULEFER (EC), I would like to place this store order:",wa_total:"Total",wa_booking_intro:"Hi, I would like to book BRULEFER (EC).",wa_fan:"Hi, I want to join the BRULEFER (EC) fan list. My email:",
 bk_name:"Name",bk_email:"Email",bk_date:"Event date",bk_city:"City / Club",bk_type:"Event type",bk_msg:"Message",subject:"Booking BRULEFER (EC)",
 ecuador:"ECUADOR"},
-pt:{sc_new:"NOVO",sc_liveset:"LIVE SET",nav_sets:"Sets ao vivo",sets_h:"Sets ao vivo / Live sets",sets_sub:"Assista e ouça seus sets direto aqui, sem sair do site.",video_set:"VIDEO SET",watch_yt:"Ver no YouTube",channel_yt:"Canal @bruleferec",open_sc:"Abrir no SoundCloud",gallery_title:"Galeria editorial",nav_bio:"Bio",nav_music:"Música",nav_store:"Loja",nav_tour:"Datas",nav_gallery:"Galeria",nav_booking:"Booking",cart:"Carrinho",
+pt:{chile:"CHILE",flyers_h:"Arquivo de apresentações",sc_new:"NOVO",sc_liveset:"LIVE SET",nav_sets:"Sets ao vivo",sets_h:"Sets ao vivo / Live sets",sets_sub:"Assista e ouça seus sets direto aqui, sem sair do site.",video_set:"VIDEO SET",watch_yt:"Ver no YouTube",channel_yt:"Canal @bruleferec",open_sc:"Abrir no SoundCloud",gallery_title:"Galeria editorial",nav_bio:"Bio",nav_music:"Música",nav_store:"Loja",nav_tour:"Datas",nav_gallery:"Galeria",nav_booking:"Booking",cart:"Carrinho",
 hero_loc:"VIÑA DEL MAR, CHILE · EQUADOR",hero_eyebrow:"DJ · PRODUTOR · TECH MINIMAL / DEEP TECH",badge_world:"MUNDIAL · ESSENTIAL MINIMAL",
 cta_listen:"Ouvir agora",cta_store:"Loja — Drop 001",scroll:"ROLE",
 bio_title:"Bio & Trajetória",
@@ -117,14 +117,35 @@ const PLATFORMS = [
  ["YouTube","https://www.youtube.com/@bruleferec"]
 ];
 const TOUR = [
- ["Montañita","Lost Beach Club x Kankari"],["Guayaquil","Under City Stars"],["Ambato","M session"],
- ["Machala","Michifú events"],["Guaranda","Club garage"],["Manta","Manta underground"],["Loja","Nomadasclub"]
+ ["Montañita","Lost Beach Club x Kankari","EC"],
+ ["Las Condes, Santiago Chile","Glitch Society","CL"],
+ ["Quillota, Chile","Club Garage","CL"],
+ ["Guayaquil","Under City Stars","EC"],
+ ["Ambato","M session","EC"],
+ ["Machala","Michifú events","EC"],
+ ["Guaranda","Club garage","EC"],
+ ["Manta","Manta underground","EC"],
+ ["Loja","Nomadasclub","EC"],
+ ["Quilpué, Chile","Bourbon Club (Trotamundos Bar)","CL"]
+];
+const FLYERS = [
+ ["flyer-01-sunn-glitch","SUNN. · Glitch Society — Las Condes, Santiago"],
+ ["flyer-02-glitch-sunn","Glitch Society x SUNN. — Santiago de Chile"],
+ ["flyer-03-bourbon-subitiva","Bourbon Club — Subitiva, Quilpué"],
+ ["flyer-04-msessions-ambato","M-Sessions · Techno Night Sessions II — Ambato"],
+ ["flyer-05-laperla-guayaquil","Guayaquil Vibe · La Perla Sessions"],
+ ["flyer-06-overload-gye","Guayaquil Vibe · Overload GYE"],
+ ["flyer-07-free-dance","Free Dance · The Beach Club"],
+ ["flyer-08-la-tour","La Tour · Abril 28"],
+ ["flyer-09-ibiza-cafe","Ibiza Café · Internacional Showcase"],
+ ["flyer-10-halftime","Halftime Club · World Rave Showcase"]
 ];
 const GALLERY = [
  ["smoke-neon","tall","BRULEFER / 01"],["hero-neon-blue","tall","BRULEFER / 02"],["red-motion","","BRULEFER / 03"],
  ["urban-squat","","BRULEFER / 04"],["seated-dark","tall","BRULEFER / 05"],["studio-leather-1","","BRULEFER / 06"],
  ["blue-motion","","BRULEFER / 07"],["studio-leather-2","tall","BRULEFER / 08"],["orange-halo","","BRULEFER / 09"],
- ["urban-stand","","BRULEFER / 10"],["studio-leather-3","","BRULEFER / 11"]
+ ["urban-stand","","BRULEFER / 10"],["studio-leather-3","","BRULEFER / 11"],
+ ["live-booth","","BRULEFER / 12 · Live"]
 ];
 const SIZES = ["S","M","L","XL","XXL"];
 const PRODUCTS = [
@@ -165,7 +186,8 @@ function renderTracks(){
   $("#releaseGrid").innerHTML = RELEASES.map((r,i) => '<article class="release"><span class="idx">0'+(i+1)+'</span><img class="rel-cover" src="assets/img/rel-'+r[3]+'.webp" alt="'+esc(r[0])+' — '+esc(r[2])+'" width="270" height="270" loading="lazy" decoding="async"><div class="rel-txt"><b>'+esc(r[0])+'</b><span class="rel-artist">'+esc(r[1])+'</span><span class="rel-label">'+esc(r[2])+'</span></div></article>').join("");
 }
 function renderTour(){
-  $("#tourList").innerHTML = TOUR.map((x,i) => '<li class="tour-item"><span class="n">0'+(i+1)+'</span><div><b>'+esc(x[0])+'</b><span class="c">'+esc(x[1])+'</span></div><span class="flag">'+t("ecuador")+'</span></li>').join("");
+  $("#tourList").innerHTML = TOUR.map((x,i) => '<li class="tour-item"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div><b>'+esc(x[0])+'</b><span class="c">'+esc(x[1])+'</span></div><span class="flag">'+t(x[2]==="CL"?"chile":"ecuador")+'</span></li>').join("");
+  const fg = $("#flyerGrid"); if (fg) fg.innerHTML = FLYERS.map((f,i) => '<figure class="flyer reveal"><button class="flyer-btn" data-f="'+i+'" aria-label="'+esc(f[1])+'"><img src="assets/img/flyers/'+f[0]+'.webp" alt="'+esc(f[1])+'" loading="lazy" decoding="async"></button><figcaption class="mono"><span class="fn">'+String(i+1).padStart(2,"0")+'</span>'+esc(f[1])+'</figcaption></figure>').join("");
 }
 function renderGallery(){
   $("#galleryGrid").innerHTML = GALLERY.map((g,i) => '<button class="g-item '+g[1]+' reveal" data-i="'+i+'" aria-label="'+g[2]+'"><img src="assets/img/'+g[0]+'.webp" alt="'+g[2]+' — BRULEFER (EC)" loading="lazy"><span>'+g[2]+'</span></button>').join("");
@@ -378,9 +400,12 @@ $("#spotifyClose").addEventListener("click", () => toggleSpotify(false));
 
 /* ---------- lightbox ---------- */
 const lb = $("#lightbox"); let lbI = 0;
-function showLb(i){ lbI = (i+GALLERY.length)%GALLERY.length; $("#lbImg").src = "assets/img/"+GALLERY[lbI][0]+".webp"; $("#lbImg").alt = GALLERY[lbI][2]; lb.classList.add("open"); lb.setAttribute("aria-hidden","false"); }
+let LBL = null;
+const lbList = () => LBL || GALLERY.map(g => ["assets/img/"+g[0]+".webp", g[2]]);
+function showLb(i, list){ if (list !== undefined) LBL = list; const L = lbList(); lbI = (i+L.length)%L.length; $("#lbImg").src = L[lbI][0]; $("#lbImg").alt = L[lbI][1]; lb.classList.add("open"); lb.setAttribute("aria-hidden","false"); }
 function closeLb(){ lb.classList.remove("open"); lb.setAttribute("aria-hidden","true"); }
-$("#galleryGrid").addEventListener("click", e => { const b = e.target.closest(".g-item"); if (b) showLb(+b.dataset.i); });
+$("#galleryGrid").addEventListener("click", e => { const b = e.target.closest(".g-item"); if (b) showLb(+b.dataset.i, null); });
+document.addEventListener("click", e => { const b = e.target.closest(".flyer-btn"); if (b) showLb(+b.dataset.f, FLYERS.map(f => ["assets/img/flyers/"+f[0]+".webp", f[1]])); });
 $("#lbClose").addEventListener("click", closeLb);
 $("#lbPrev").addEventListener("click", () => showLb(lbI-1));
 $("#lbNext").addEventListener("click", () => showLb(lbI+1));
