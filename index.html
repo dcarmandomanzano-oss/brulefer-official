@@ -370,7 +370,7 @@
   function hide(){ pl.classList.add('gone'); pl.style.display='none'; pl.style.pointerEvents='none'; root.classList.remove('pl-lock'); }
   var loaded=document.readyState==='complete';
   if(!loaded) window.addEventListener('load',function(){ loaded=true; });
-  setTimeout(function(){ exit(); },1400);
+  setTimeout(function(){ exit(); },Math.max(500,1350-performance.now()));
   // fallback garantizado: nunca bloquea la página
   setTimeout(function(){ finished=true; hide(); },3600);
 })();
