@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/hero-leather.webp">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -347,7 +347,7 @@
 <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lb-close" id="lbClose" aria-label="Cerrar">✕</button><button class="lb-nav prev" id="lbPrev" aria-label="Anterior">‹</button><img id="lbImg" src="" alt=""><button class="lb-nav next" id="lbNext" aria-label="Siguiente">›</button></div>
 <div class="toast mono" id="toast" role="status"></div>
 
-<script src="app.js"></script>
+<script src="app.js?v=4"></script>
 <script>
 /* ===== v3 PRELOADER / INTRO ===== */
 (function(){
@@ -357,7 +357,7 @@
   try{ var l=localStorage.getItem('brulefer_lang'); var st=pl.querySelector('.pl-status'); if(l&&TXT[l]&&st) st.textContent=TXT[l]; }catch(e){}
   root.classList.add('pl-lock');
   var bar=document.getElementById('plBar'), cnt=document.getElementById('plCount');
-  var DUR=1300, t0=performance.now(), finished=false;
+  var DUR=1900, t0=performance.now(), finished=false;
   function setP(p){ p=Math.max(0,Math.min(100,p)); if(bar) bar.style.width=p+'%'; if(cnt) cnt.textContent=String(Math.round(p)).padStart(2,'0'); }
   function tick(now){ if(finished) return; var k=Math.min(1,(now-t0)/DUR); var e=1-Math.pow(1-k,2.2); setP(e*100); if(k<1) requestAnimationFrame(tick); }
   requestAnimationFrame(tick);
@@ -370,9 +370,9 @@
   function hide(){ pl.classList.add('gone'); pl.style.display='none'; pl.style.pointerEvents='none'; root.classList.remove('pl-lock'); }
   var loaded=document.readyState==='complete';
   if(!loaded) window.addEventListener('load',function(){ loaded=true; });
-  setTimeout(function(){ exit(); },Math.max(500,1350-performance.now()));
+  setTimeout(function(){ exit(); },2000);
   // fallback garantizado: nunca bloquea la página
-  setTimeout(function(){ finished=true; hide(); },3600);
+  setTimeout(function(){ finished=true; hide(); },4500);
 })();
 </script>
 </body>
