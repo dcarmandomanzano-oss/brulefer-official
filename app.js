@@ -8,7 +8,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 
 /* ---------- i18n ---------- */
 const I18N = {
-es:{nav_sets:"Sets en vivo",sets_h:"Sets en vivo / Live sets",sets_sub:"Mira y escucha sus sets directo aquí, sin salir de la web.",video_set:"VIDEO SET",watch_yt:"Ver en YouTube",channel_yt:"Canal @bruleferec",open_sc:"Abrir en SoundCloud",gallery_title:"Galería editorial",nav_bio:"Bio",nav_music:"Música",nav_store:"Tienda",nav_tour:"Fechas",nav_gallery:"Galería",nav_booking:"Booking",cart:"Carrito",
+es:{sc_new:"NUEVO",sc_liveset:"LIVE SET",nav_sets:"Sets en vivo",sets_h:"Sets en vivo / Live sets",sets_sub:"Mira y escucha sus sets directo aquí, sin salir de la web.",video_set:"VIDEO SET",watch_yt:"Ver en YouTube",channel_yt:"Canal @bruleferec",open_sc:"Abrir en SoundCloud",gallery_title:"Galería editorial",nav_bio:"Bio",nav_music:"Música",nav_store:"Tienda",nav_tour:"Fechas",nav_gallery:"Galería",nav_booking:"Booking",cart:"Carrito",
 hero_loc:"VIÑA DEL MAR, CHILE · ECUADOR",hero_eyebrow:"DJ · PRODUCTOR · TECH MINIMAL / DEEP TECH",badge_world:"MUNDIAL · ESSENTIAL MINIMAL",
 cta_listen:"Escuchar ahora",cta_store:"Tienda — Drop 001",scroll:"DESLIZA",
 bio_title:"Bio & Trayectoria",
@@ -33,7 +33,7 @@ req:"Completa tu nombre y correo.",sent_wa:"Abriendo WhatsApp…",sent_mail:"Abr
 wa_order_intro:"Hola BRULEFER (EC), quiero hacer este pedido de la tienda:",wa_total:"Total",wa_booking_intro:"Hola, quiero contratar a BRULEFER (EC).",wa_fan:"Hola, quiero unirme a la lista de fans de BRULEFER (EC). Mi correo:",
 bk_name:"Nombre",bk_email:"Correo",bk_date:"Fecha del evento",bk_city:"Ciudad / Club",bk_type:"Tipo de evento",bk_msg:"Mensaje",subject:"Booking BRULEFER (EC)",
 ecuador:"ECUADOR"},
-en:{nav_sets:"Live sets",sets_h:"Live sets",sets_sub:"Watch and listen to his sets right here, without leaving the site.",video_set:"VIDEO SET",watch_yt:"Watch on YouTube",channel_yt:"Channel @bruleferec",open_sc:"Open on SoundCloud",gallery_title:"Editorial gallery",nav_bio:"Bio",nav_music:"Music",nav_store:"Store",nav_tour:"Tour",nav_gallery:"Gallery",nav_booking:"Booking",cart:"Cart",
+en:{sc_new:"NEW",sc_liveset:"LIVE SET",nav_sets:"Live sets",sets_h:"Live sets",sets_sub:"Watch and listen to his sets right here, without leaving the site.",video_set:"VIDEO SET",watch_yt:"Watch on YouTube",channel_yt:"Channel @bruleferec",open_sc:"Open on SoundCloud",gallery_title:"Editorial gallery",nav_bio:"Bio",nav_music:"Music",nav_store:"Store",nav_tour:"Tour",nav_gallery:"Gallery",nav_booking:"Booking",cart:"Cart",
 hero_loc:"VIÑA DEL MAR, CHILE · ECUADOR",hero_eyebrow:"DJ · PRODUCER · TECH MINIMAL / DEEP TECH",badge_world:"WORLDWIDE · ESSENTIAL MINIMAL",
 cta_listen:"Listen now",cta_store:"Store — Drop 001",scroll:"SCROLL",
 bio_title:"Bio & Journey",
@@ -58,7 +58,7 @@ req:"Please fill in your name and email.",sent_wa:"Opening WhatsApp…",sent_mai
 wa_order_intro:"Hi BRULEFER (EC), I would like to place this store order:",wa_total:"Total",wa_booking_intro:"Hi, I would like to book BRULEFER (EC).",wa_fan:"Hi, I want to join the BRULEFER (EC) fan list. My email:",
 bk_name:"Name",bk_email:"Email",bk_date:"Event date",bk_city:"City / Club",bk_type:"Event type",bk_msg:"Message",subject:"Booking BRULEFER (EC)",
 ecuador:"ECUADOR"},
-pt:{nav_sets:"Sets ao vivo",sets_h:"Sets ao vivo / Live sets",sets_sub:"Assista e ouça seus sets direto aqui, sem sair do site.",video_set:"VIDEO SET",watch_yt:"Ver no YouTube",channel_yt:"Canal @bruleferec",open_sc:"Abrir no SoundCloud",gallery_title:"Galeria editorial",nav_bio:"Bio",nav_music:"Música",nav_store:"Loja",nav_tour:"Datas",nav_gallery:"Galeria",nav_booking:"Booking",cart:"Carrinho",
+pt:{sc_new:"NOVO",sc_liveset:"LIVE SET",nav_sets:"Sets ao vivo",sets_h:"Sets ao vivo / Live sets",sets_sub:"Assista e ouça seus sets direto aqui, sem sair do site.",video_set:"VIDEO SET",watch_yt:"Ver no YouTube",channel_yt:"Canal @bruleferec",open_sc:"Abrir no SoundCloud",gallery_title:"Galeria editorial",nav_bio:"Bio",nav_music:"Música",nav_store:"Loja",nav_tour:"Datas",nav_gallery:"Galeria",nav_booking:"Booking",cart:"Carrinho",
 hero_loc:"VIÑA DEL MAR, CHILE · EQUADOR",hero_eyebrow:"DJ · PRODUTOR · TECH MINIMAL / DEEP TECH",badge_world:"MUNDIAL · ESSENTIAL MINIMAL",
 cta_listen:"Ouvir agora",cta_store:"Loja — Drop 001",scroll:"ROLE",
 bio_title:"Bio & Trajetória",
