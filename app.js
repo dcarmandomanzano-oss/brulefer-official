@@ -98,9 +98,15 @@ const TRACKS = [
  ["Keep Down (Original Mix)","Kayked LTD"]
 ];
 const RELEASES = [
- ["Molecular","Ars Nova Music"],["BaBi","Mystic Label"],["Fuck System","Manicomio Music"],
- ["Deep-Tech Rhythms Vol. 10","LW Recordings"],["Te Gusta","GRUNT"],["Under — Brulefer (EC) & Leo Mellad","MK17"],
- ["Skyline","For Groovers Music"],["Candy EP","Macoma Records"],["Best of Ole Records","Ole Groove"]
+ ["Erotic Dance (Original Mix)","Jemss, Brulefer (EC)","PL7","erotic-dance"],
+ ["Amanecer (Original Mix)","Brulefer (EC)","HOTOVEN","amanecer"],
+ ["BaBi (Original Mix)","Brulefer (EC)","Mystic Label","babi"],
+ ["My Self (Original Mix)","Brulefer (EC)","PL7","my-self"],
+ ["Bring it (Original Mix)","Brulefer (EC)","Manicomio Music","bring-it"],
+ ["Traketeo (Original Mix)","Jemss, Brulefer (EC)","Habla Music","traketeo"],
+ ["Something Is Right (Original Mix)","Jemss, Brulefer (EC)","Habla Music","something-is-right"],
+ ["Back (Original Mix)","Brulefer (EC)","HOTOVEN","back"],
+ ["Street (Original Mix)","Brulefer (EC)","For Groovers Music","street"]
 ];
 const PLATFORMS = [
  ["Spotify","https://open.spotify.com/artist/6LAI2elVZtYto55yZyi6P6"],
@@ -156,7 +162,7 @@ function renderTracks(){
   }).join("");
   $$("#trackList .track").forEach(el => el.addEventListener("click", e => { if (e.target.closest("a")) return; $$("#trackList .track").forEach(x=>x.classList.remove("on")); el.classList.add("on"); }));
   $("#platforms").innerHTML = PLATFORMS.map(p => '<a class="plat" href="'+p[1]+'" target="_blank" rel="noopener"><span>'+p[0]+'</span><span>↗</span></a>').join("");
-  $("#releaseGrid").innerHTML = RELEASES.map((r,i) => '<div class="release"><span class="idx">0'+(i+1)+'</span><div class="cover">'+esc(r[0].replace(/[^A-Za-z]/g,"").slice(0,2).toUpperCase())+'</div><div><b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span></div></div>').join("");
+  $("#releaseGrid").innerHTML = RELEASES.map((r,i) => '<article class="release"><span class="idx">0'+(i+1)+'</span><img class="rel-cover" src="assets/img/rel-'+r[3]+'.webp" alt="'+esc(r[0])+' — '+esc(r[2])+'" width="270" height="270" loading="lazy" decoding="async"><div class="rel-txt"><b>'+esc(r[0])+'</b><span class="rel-artist">'+esc(r[1])+'</span><span class="rel-label">'+esc(r[2])+'</span></div></article>').join("");
 }
 function renderTour(){
   $("#tourList").innerHTML = TOUR.map((x,i) => '<li class="tour-item"><span class="n">0'+(i+1)+'</span><div><b>'+esc(x[0])+'</b><span class="c">'+esc(x[1])+'</span></div><span class="flag">'+t("ecuador")+'</span></li>').join("");
